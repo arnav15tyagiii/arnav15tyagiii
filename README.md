@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I am Arnav Tyagi
 
-<!--
-**arnav15tyagiii/arnav15tyagiii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- BCA Cybersecurity student at K.R. Mangalam University, Gurugram
+- Currently learning Python, Linux, Git, and cybersecurity fundamentals
+- Interested in Cybersecurity, Ethical Hacking, and Network Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python (Beginner), Bash / Shell Scripting |
+| Tools | Git, GitHub, VS Code, Linux Terminal |
+| Concepts | Networking Fundamentals, Linux, Cybersecurity Basics |
+
+## Currently Working On
+
+- Learning cybersecurity fundamentals
+- Practicing Linux commands and Python
+- Improving Git and GitHub skills
+- Working on academic lab projects
+
+## Career Goal
+
+To develop strong cybersecurity skills and gain practical experience in security and ethical hacking.
+
+## Connect With Me
+
+- LinkedIn: www.linkedin.com/in/arnavtyagi15
+- Email: arnav15tyagiii@gmail.com
+- Github: https://github.com/arnav15tyagiii
+-
